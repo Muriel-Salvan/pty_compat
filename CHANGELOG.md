@@ -1,3 +1,15 @@
+# [v2.0.2](https://github.com/Muriel-Salvan/pty_compat/compare/v2.0.1...v2.0.2) (2026-12-03 19:10:07)
+
+## Global changes
+### Patches
+
+* [chore(deps): bump dependencies and improve coverage reporting](https://github.com/Muriel-Salvan/pty_compat/commit/74eeab081d9648577e1d7d20e293214076723b45)
+
+## Changes for deps
+### Patches
+
+* [chore(deps): bump dependencies and improve coverage reporting](https://github.com/Muriel-Salvan/pty_compat/commit/74eeab081d9648577e1d7d20e293214076723b45)
+
 # [v2.0.1](https://github.com/Muriel-Salvan/pty_compat/compare/v2.0.0...v2.0.1) (2026-07-01 15:43:51)
 
 ### Patches
